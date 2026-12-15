@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+private_data/
+local_config.*
+outputs/
+build/
+dist/
+
+# Never commit local scope captures or historical lab data
+*.bin
+*.trc
+oscilloscope_raw_data*.csv
+waveform.csv
+capture_metadata.json
+*.npz
+
+# Historical audit and local review material (tracked history remains private)
+results/
+audit.py
+*.sha256.json

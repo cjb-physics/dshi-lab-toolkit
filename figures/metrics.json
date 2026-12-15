@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "true_beat_fwhm_hz": 176000.0,
+  "sample_rate_hz": 250000000.0,
+  "duration_s": 0.01,
+  "segment_samples": 125000,
+  "window": "hann",
+  "overlap_samples": 62500,
+  "seed": 2026,
+  "fit_half_span_hz": 1000000.0,
+  "center_hz": 79999138.56388089,
+  "beat_fwhm_hz": 178156.76438845016,
+  "peak_above_floor_v2_per_hz": 1.7934713493760128e-08,
+  "floor_v2_per_hz": 5.8006958530548445e-24,
+  "bin_spacing_hz": 1999.9999999962747,
+  "peak_to_floor_db": null,
+  "long_delay_laser_fwhm_hz": 89078.38219422508
+}

@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dshi-lab"
+version = "0.6.0"
+description = "Voltage PSD and delayed self-heterodyne beat-note linewidth characterization"
+readme = "README.md"
+keywords = ["laser linewidth", "interferometry", "spectral estimation", "optical metrology"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7"]
+
+[project.scripts]
+dshi-lab = "dshi_lab.cli:main"
+
+[project.optional-dependencies]
+hardware = ["pyvisa>=1.13"]
+test = ["pytest>=7"]
+notebook = ["jupyterlab>=4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
