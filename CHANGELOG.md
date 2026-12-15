@@ -1,11 +1,18 @@
 # Changelog
 
-## 0.6.0 — release preparation (unreleased)
+## 1.0.0 — initial software release
+
+- First standalone software release with MIT licensing and citation metadata.
+- Includes the offline RF linewidth workflow, synthetic validation and documented experimental acquisition adapter.
+- Live hardware validation, short-delay retrieval and general calibrated uncertainty remain outside the validated scope.
+- No experimental laboratory data are included.
+
+## 0.6.0 — release preparation
 
 - Consolidated user guide, API reference, scientific references, contribution guidance and release review workflow.
 - Cross-platform test/build checks and explicit clean-review export.
 - Existing synthetic example figures unchanged; no new hardware certification claims.
-- Publication, license, creator list and DOI pending.
+- Prepared publication metadata for the subsequent initial release.
 
 ## 0.5.2 — synthetic stress validation
 

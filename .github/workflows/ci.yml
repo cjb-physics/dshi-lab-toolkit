@@ -1,7 +1,7 @@
 name: Offline tests and package build
 on:
   push:
-    branches: [main, step07-release-preparation]
+    branches: [main]
   pull_request:
   workflow_dispatch:
 

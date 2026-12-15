@@ -1,6 +1,6 @@
 # API and output reference
 
-Arguments are in SI units unless a name explicitly indicates dB, ADC counts or another unit. APIs are provisional until the first public release.
+Arguments are in SI units unless a name explicitly indicates dB, ADC counts or another unit. Use the version-specific documentation when reproducing an analysis; interfaces may evolve in later releases.
 
 | Module | Function / class | Purpose |
 |---|---|---|

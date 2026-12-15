@@ -1,2 +1,2 @@
-"""DSHI-Lab development prototype."""
-__version__ = "0.6.0"
+"""DSHI-Lab: delayed self-heterodyne linewidth characterization."""
+__version__ = "1.0.0"

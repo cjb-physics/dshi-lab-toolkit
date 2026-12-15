@@ -1,6 +1,6 @@
 # Contributing and scientific review
 
-This development repository is not yet licensed for public redistribution. Final licensing and contributor credit require approval from relevant rights holders.
+DSHI-Lab is licensed under the [MIT License](LICENSE). Contributions must be compatible with that license and respect third-party rights. The original software creator and maintainer is Cody Brannan.
 
 Use a separate branch, describe the scientific motivation, provide a minimal synthetic reproducer, and add tests. Review units, normalization, estimator assumptions and edge cases; do not accept a fit solely because its result is near an expected linewidth. Record seeds, settings and dependency versions for numerical results.
 

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software in research, please cite the archived version."
+title: "DSHI-Lab: A Python Toolkit for Delayed Self-Heterodyne Laser Linewidth Characterization"
+type: software
+version: "1.0.0"
+authors:
+  - given-names: Cody
+    family-names: Brannan
+license: MIT
+repository-code: "https://github.com/cjb-physics/dshi-lab-toolkit"
+url: "https://github.com/cjb-physics/dshi-lab-toolkit"
+abstract: >-
+  A Python research software toolkit for delayed self-heterodyne laser
+  linewidth characterization, including voltage waveform processing,
+  normalized power spectral estimation, Lorentzian fitting, quality
+  diagnostics, finite-delay simulation, model-conditional statistical
+  uncertainty, and reproducible synthetic validation. Developed independently
+  of a specific optical setup, with optical metrology and sodium laser guide
+  star applications in mind. Offline analysis is synthetically validated;
+  live LeCroy acquisition remains experimental. Optical linewidth inference
+  requires appropriate long-delay Lorentzian assumptions.
+keywords:
+  - delayed self-heterodyne interferometry
+  - laser linewidth
+  - optical metrology
+  - power spectral density
+  - sodium laser guide stars
+  - scientific Python
+  - research software

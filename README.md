@@ -1,8 +1,12 @@
 # DSHI-Lab
 
-**Development version 0.6.0 — release preparation.** Research software for delayed self-heterodyne (DSHI) laser linewidth characterization. Offline analysis is synthetically validated; live LeCroy acquisition is experimental and has not been hardware-certified. Licensing, contributor credit and publication approval are pending.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](pyproject.toml)
 
-DSHI-Lab processes uniformly sampled RF beat voltage records, produces normalized voltage power spectral densities, and fits Lorentzian beat profiles. Its development was motivated by narrow-linewidth laser characterization for sodium laser guide star applications. No oscilloscope is needed for offline analysis or synthetic demonstrations.
+**Version 1.0.0 | Author: Cody Brannan**
+
+Research software for delayed self-heterodyne (DSHI) laser linewidth characterization. Offline analysis is synthetically validated; live LeCroy acquisition is experimental and has not been hardware-certified.
+
+DSHI-Lab processes uniformly sampled RF beat voltage records, produces normalized voltage power spectral densities, and fits Lorentzian beat profiles. The software was developed independently of a specific optical setup, motivated by narrow-linewidth laser characterization for sodium laser guide star applications. No oscilloscope is needed for offline analysis or synthetic demonstrations.
 
 ![Synthetic beat spectrum](figures/02_beat_spectrum.png)
 
@@ -61,6 +65,16 @@ The validation documentation records larger runs, seeds, settings, statistics an
 
 ## Citation, license and contributions
 
-This is a private development version, not the permanent public archive. Final creator credit, software license, version-specific DOI and archival links will be added after permissions and review. A Zenodo archive is a citable software record, not a peer-reviewed article or certification. Report problems with a minimal synthetic reproducer; do not share private lab traces, instrument identifiers or confidential data.
+**Author and copyright holder:** Cody Brannan. Released under the [MIT License](LICENSE).
+
+If you use DSHI-Lab in research, cite the exact software version using [CITATION.cff](CITATION.cff). The initial citation is:
+
+> Brannan, C. *DSHI-Lab: A Python Toolkit for Delayed Self-Heterodyne Laser Linewidth Characterization* (Version 1.0.0) [Computer software]. https://github.com/cjb-physics/dshi-lab-toolkit
+
+The Zenodo version DOI and archive link will be added after release archival. A Zenodo archive is a citable software record, not a peer-reviewed article or certification.
+
+AI tools assisted software development, testing, analysis and documentation. The author has continuously reviewed the work and takes responsibility for the released software.
+
+Report problems with a minimal synthetic reproducer; do not share private lab traces, instrument identifiers or confidential data.
 
 See [contribution and review guidance](CONTRIBUTING.md).
