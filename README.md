@@ -1,5 +1,7 @@
 # DSHI-Lab
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25224363.svg)](https://doi.org/10.5281/zenodo.25224363) [![Offline tests and package build](https://github.com/cjb-physics/dshi-lab-toolkit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cjb-physics/dshi-lab-toolkit/actions/workflows/ci.yml)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](pyproject.toml)
 
 **Version 1.0.0 | Author: Cody Brannan**
@@ -69,9 +71,13 @@ The validation documentation records larger runs, seeds, settings, statistics an
 
 If you use DSHI-Lab in research, cite the exact software version using [CITATION.cff](CITATION.cff). The initial citation is:
 
-> Brannan, C. *DSHI-Lab: A Python Toolkit for Delayed Self-Heterodyne Laser Linewidth Characterization* (Version 1.0.0) [Computer software]. https://github.com/cjb-physics/dshi-lab-toolkit
+> Brannan, C. (2026). *DSHI-Lab: A Python Toolkit for Delayed Self-Heterodyne Laser Linewidth Characterization* (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25224363
 
-The Zenodo version DOI and archive link will be added after release archival. A Zenodo archive is a citable software record, not a peer-reviewed article or certification.
+- [Archived v1.0.0 source and version DOI](https://doi.org/10.5281/zenodo.25224363) — published December 15, 2026 (Zenodo record date).
+- [Concept DOI (all versions)](https://doi.org/10.5281/zenodo.25224362) — resolves to the latest archived version.
+- [GitHub release v1.0.0](https://github.com/cjb-physics/dshi-lab-toolkit/releases/tag/v1.0.0).
+
+For reproducibility, cite the version-specific DOI of the software used. The Zenodo archive is a citable software record, not a peer-reviewed article or certification.
 
 AI tools assisted software development, testing, analysis and documentation. The author has continuously reviewed the work and takes responsibility for the released software.
 

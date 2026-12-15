@@ -3,6 +3,8 @@ message: "If you use this software in research, please cite the archived version
 title: "DSHI-Lab: A Python Toolkit for Delayed Self-Heterodyne Laser Linewidth Characterization"
 type: software
 version: "1.0.0"
+date-released: "2026-12-15"
+doi: "10.5281/zenodo.25224363"
 authors:
   - given-names: Cody
     family-names: Brannan
